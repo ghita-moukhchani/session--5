@@ -1,0 +1,108 @@
+[
+    {
+        "id": 1,
+        "name": "Blush Day",
+        "price": 450,
+        "category": "Everyday",
+        "new": true,
+        "image": "images/blush-day.jpg",
+        "colors": [
+            "#E8A5AE",
+            "#C96F7F",
+            "#2B2326",
+            "#E6D3B8"
+        ],
+        "description": "Abaya fluide avec manches évasées et finitions délicates. Parfaite pour un look doux et élégant au quotidien."
+    },
+    {
+        "id": 2,
+        "name": "Lina Flow",
+        "price": 480,
+        "category": "Everyday",
+        "new": false,
+        "image": "images/lina-flow.jpg",
+        "colors": [
+            "#A58A6C",
+            "#6B5A4C"
+        ],
+        "description": "Coupe ample et légère, boutons devant. Un basique confortable pour toutes les occasions."
+    },
+    {
+        "id": 3,
+        "name": "Soft Noir",
+        "price": 450,
+        "category": "Special",
+        "new": false,
+        "image": "images/soft-noir.jpg",
+        "colors": [
+            "#D8B89A",
+            "#E6CBB0"
+        ],
+        "description": "Un noir doux et profond, pensé pour les sorties et les moments spéciaux."
+    },
+    {
+        "id": 4,
+        "name": "Rose Mood",
+        "price": 470,
+        "category": "Everyday",
+        "new": true,
+        "image": "images/rose-mood.jpg",
+        "colors": [
+            "#C96F7F",
+            "#E8A5AE"
+        ],
+        "description": "Un rose poudré qui se porte facilement, avec une belle matière qui tombe bien."
+    },
+    {
+        "id": 5,
+        "name": "Cloud Beige",
+        "price": 440,
+        "category": "Everyday",
+        "new": false,
+        "image": "images/cloud-beige.jpg",
+        "colors": [
+            "#B5766E",
+            "#D99AA0"
+        ],
+        "description": "Beige clair et lumineux, léger comme un nuage. Idéal pour la journée."
+    },
+    {
+        "id": 6,
+        "name": "Moka Touch",
+        "price": 460,
+        "category": "Special",
+        "new": true,
+        "image": "images/moka-touch.jpg",
+        "colors": [
+            "#2B2326",
+            "#C96F7F"
+        ],
+        "description": "Une teinte moka chaleureuse, coupe structurée pour un look soigné."
+    },
+    {
+        "id": 7,
+        "name": "Midnight",
+        "price": 500,
+        "category": "Special",
+        "new": false,
+        "image": "images/midnight.jpg",
+        "colors": [
+            "#2B2326",
+            "#4A4044"
+        ],
+        "description": "Noire et élégante, avec des détails fins. Notre pièce phare des soirées."
+    },
+    {
+        "id": 8,
+        "name": "Sakura",
+        "price": 450,
+        "category": "Special",
+        "new": true,
+        "image": "images/sakura.jpg",
+        "colors": [
+            "#C96F7F",
+            "#E8A5AE"
+        ],
+        "description": "Rose cerisier, manches larges et voile assorti. Féminine et délicate."
+    }
+]

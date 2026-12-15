@@ -1,0 +1,254 @@
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #241A20;
+    color: white;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    background-color: #C1A0AC;
+}
+
+.navbar h2 {
+    margin: 0;
+    font-size: 25px;
+}
+
+.navbar h2 span {
+    color: #F5E5EB;
+}
+
+.menu {
+    display: flex;
+    gap: 30px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #4A3F4B;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: #16131F;
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 8%;
+    min-height: 480px;
+    background: linear-gradient(100deg, #C1A0AC, #4A3F4B, #806C79);
+}
+
+.hero-content {
+    width: 100%;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 55px;
+    margin: 0 0 20px;
+}
+
+.hero-content h1 span {
+    color: #4A3F4B;
+}
+
+.hero-content p {
+    font-size: 19px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.project-stats {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin: 30px 0;
+}
+
+.stat {
+    border: 1px solid rgba(22, 19, 31, 0.5);
+    padding: 15px 25px;
+    border-radius: 15px;
+    background-color: rgba(240, 217, 228, 0.15);
+    text-align: center;
+}
+
+.stat h3 {
+    margin: 0;
+    font-size: 30px;
+    color: #F5E5EB;
+}
+
+.stat p {
+    font-size: 15px;
+    margin: 5px 0 0;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: #241A20;
+    color: #F0D9E4;
+    padding: 14px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+
+
+.projets-section {
+    padding: 50px 6%;
+}
+
+.projets-section h2 {
+    text-align: center;
+    font-size: 35px;
+    margin: 0 0 10px;
+}
+
+.projets-section h2 span {
+    color: #C1A0AC;
+}
+
+.section-description {
+    text-align: center;
+    margin-bottom: 35px;
+    color: #C1A0AC;
+}
+
+
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    background-color: #C1A0AC;
+    color: #241A20;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px #806C79;
+}
+
+.project-card img,
+.image-placeholder {
+    width: 100%;
+    height: 170px;
+    display: block;
+}
+
+.project-card img {
+    object-fit: cover;
+}
+
+.image-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 60px;
+    font-weight: bold;
+    color: #F5E5EB;
+    background: linear-gradient(135deg, #4A3F4B, #806C79);
+}
+
+.card-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 15px;
+}
+
+.card-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.card-header h3 {
+    margin: 0;
+    font-size: 16px;
+    flex: 1 1 140px;
+}
+
+.status {
+    font-size: 11px;
+    padding: 6px 10px;
+    border-radius: 15px;
+    white-space: nowrap;
+}
+
+.completed {
+    background-color: #16131F;
+    color: #F0D9E4;
+}
+
+.status progress {
+    background-color: #F5E5EB;
+    color: #4A3F4B;
+    border: 1px solid #4A3F4B;
+}
+
+.description {
+    font-size: 13px;
+    line-height: 1.5;
+    margin: 0 0 12px;
+}
+
+.category {
+    font-size: 13px;
+    margin: 0 0 12px;
+}
+
+.technologies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 15px;
+}
+
+.technology {
+    background-color: #4A3F4B;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 15px;
+    font-size: 11px;
+}
+
+.project-button {
+    display: inline-block;
+    align-self: flex-start;
+    margin-top: auto;           
+    background-color: #F0D9E4;
+    color: #16131F;
+    padding: 10px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #382B34;
+    color: white;
+    margin-top: 40px;
+}
