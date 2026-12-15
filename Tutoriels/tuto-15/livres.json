@@ -1,0 +1,43 @@
+
+[
+    {
+        "id": 1,
+        "titre": "Dune",
+        "auteur": "Frank Herbert",
+        "categorie": "Science-fiction",
+        "annee": 1965,
+        "disponible": true
+    },
+    {
+        "id": 2,
+        "titre": "Sapiens",
+        "auteur": "Yuval Noah Harari",
+        "categorie": "Essai",
+        "annee": 2011,
+        "disponible": false
+    },
+    {
+        "id": 3,
+        "titre": "Le Hobbit",
+        "auteur": "J.R.R. Tolkien",
+        "categorie": "Fantastique",
+        "annee": 2012,
+        "disponible": true
+    },
+    {
+        "id": 4,
+        "titre": "L'Alchimiste",
+        "auteur": "Paulo Coelho",
+        "categorie": "Roman",
+        "annee": 2015,
+        "disponible": true
+    },
+    {
+        "id": 5,
+        "titre": "1984",
+        "auteur": "George Orwell",
+        "categorie": "Science-fiction",
+        "annee": 1949,
+        "disponible": false
+    }
+]
